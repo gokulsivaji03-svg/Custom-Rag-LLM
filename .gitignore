@@ -1,0 +1,9 @@
+backend/.env
+backend/.venv-sidecar/
+backend/build/
+backend/dist/
+backend/data/
+frontend/dist/
+frontend/node_modules/
+frontend/src-tauri/binaries/reflection-coach-backend-*
+frontend/src-tauri/target/

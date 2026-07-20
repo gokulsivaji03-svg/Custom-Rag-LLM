@@ -1,0 +1,22 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main-capability",
+  "description": "Permissions required by the Reflection Coach main window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-destroy",
+    {
+      "identifier": "shell:allow-spawn",
+      "allow": [
+        {
+          "name": "binaries/reflection-coach-backend",
+          "sidecar": true
+        }
+      ]
+    },
+    "shell:allow-kill",
+    "dialog:allow-save",
+    "fs:allow-write-text-file"
+  ]
+}

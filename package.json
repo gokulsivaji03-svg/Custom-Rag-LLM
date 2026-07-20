@@ -1,0 +1,11 @@
+{
+  "name": "whitebox-problem-coach",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev:all": "node scripts/dev-all.mjs",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "node scripts/run-backend.mjs"
+  }
+}
